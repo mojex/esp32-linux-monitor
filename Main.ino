@@ -36,8 +36,8 @@ Adafruit_SSD1306 display(128, 64, &Wire, OLED_RESET);
 
 // Linux login credentials used by the automatic TTY
 // authentication mechanism.
-const char* LINUX_USER = "******";
-const char* LINUX_PASS = "******";
+const char* LINUX_USER = "your_username";
+const char* LINUX_PASS = "your_password";
 
 // Linux block device monitored for disk I/O statistics.
 // Must match the device name reported in /proc/diskstats.

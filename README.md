@@ -27,6 +27,8 @@ A lightweight, zero-software-overhead hardware monitoring dashboard for Linux (U
 
 ## 📌 Pinout & Wiring
 
+<center><img src="docs/Wiring.png" alt="Wiring Diagram" width="500  "></center>
+
 | ESP32-C3 Pin | SSD1306 OLED Pin | Description |
 | :--- | :--- | :--- |
 | **GPIO 8** | SDA | I2C Data |
@@ -151,7 +153,7 @@ const char* NET_IFACE = "wlan0";    // e.g., eth0, wlan0
 
 ## 🖼️ Gallery
 
-<center><img src="a.jpg" alt="a" width="500"></center>
+<center><img src="docs/Final.jpg" alt="a" width="500"></center>
 
 
 ## 📜 License
