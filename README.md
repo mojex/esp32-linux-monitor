@@ -155,7 +155,6 @@ const char* NET_IFACE = "wlan0";    // e.g., eth0, wlan0
 
 <center><img src="docs/Final.jpg" alt="a" width="500"></center>
 
-
 ## 📜 License
 
 This project is licensed under the GNU General Public License v3.0 (GPL-3.0).
